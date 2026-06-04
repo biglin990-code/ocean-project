@@ -1,0 +1,164 @@
+﻿<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>海洋奇緣</title>
+<link rel="stylesheet" href="css/index.css">
+</head>
+<body class="intro-active">
+<section class="opening-scene" id="openingScene" aria-label="海洋奇緣開場動畫">
+  <div class="opening-sky"></div>
+  <div class="opening-sun"></div>
+  <div class="opening-sea"></div>
+  <div class="opening-shore"></div>
+  <div class="opening-bubbles" aria-hidden="true">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <div class="opening-reveal" aria-hidden="true">
+    <div class="reveal-bubble-field">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <h1 class="loading-title">Loading<span>.</span><span>.</span><span>.</span></h1>
+  </div>
+
+  <div class="opening-guide" aria-hidden="true">
+    <span class="guide-head"></span>
+    <span class="guide-body"></span>
+    <span class="guide-arm"></span>
+  </div>
+
+  <div class="opening-submarine" aria-hidden="true">
+    <span class="sub-window"></span>
+    <span class="sub-door"></span>
+    <span class="sub-tail"></span>
+  </div>
+
+  <div class="opening-text">
+    <h2>準備潛入海洋嗎？</h2>
+    <p>坐上淺水艇，一起看看海洋奇緣的故事。</p>
+    <button type="button" id="introStartBtn">開始探索</button>
+  </div>
+</section>
+<header class="navbar">
+  <div class="logo-area">
+    <img src="logo.png" alt="海洋奇緣 Logo" class="logo">
+    <h1>海洋奇緣</h1>
+  </div>
+  <nav>
+    <a href="#home">首頁</a>
+    <a href="#about">理念</a>
+    <a href="#map">探索台灣</a>
+    <a href="crisis.html">海洋危機</a>
+    <a href="#sdgs">SDGs</a>
+    <a href="game.html" class="game-link">小遊戲</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <img src="banner.jpg" alt="海洋首頁背景" class="hero-bg">
+  <div class="overlay"></div>
+  <div class="hero-glow"></div>
+  <div class="wave-band wave-back"></div>
+  <div class="floating-trash" id="trashField" aria-hidden="true"></div>
+  <div class="ambient-bubbles" aria-hidden="true">
+    <span style="left:8%; animation-duration:15s; --riseX:18px;"></span>
+    <span style="left:18%; animation-duration:18s; animation-delay:-7s; --riseX:-14px;"></span>
+    <span style="left:34%; animation-duration:14s; animation-delay:-2s; --riseX:10px;"></span>
+    <span style="left:56%; animation-duration:17s; animation-delay:-10s; --riseX:-18px;"></span>
+    <span style="left:73%; animation-duration:13s; animation-delay:-5s; --riseX:14px;"></span>
+    <span style="left:88%; animation-duration:16s; animation-delay:-12s; --riseX:-12px;"></span>
+  </div>
+  <div class="sea-life" aria-hidden="true">
+    <span class="fish fish-1" style="--fishScale:.78;"></span>
+    <span class="fish fish-2" style="--fishScale:.96;"></span>
+    <span class="fish fish-3" style="--fishScale:.65;"></span>
+  </div>
+  <div class="hero-sand" aria-hidden="true">
+    <img src="creature-hermit.png" alt="" class="sand-creature hermit">
+    <img src="creature-octopus.png" alt="" class="sand-creature octopus">
+    <img src="creature-starfish.png" alt="" class="sand-creature starfish">
+  </div>
+  <div class="wave-band wave-front"></div>
+
+  <div class="hero-content">
+    <h2>海洋奇緣</h2>
+    <p>探索台灣海洋之美<br>守護永續未來</p>
+    <a href="#map" class="btn">開始探索</a>
+    <div class="hero-badges">
+      <span class="hero-badge">互動探索</span>
+      <span class="hero-badge">認識海洋生物</span>
+      <span class="hero-badge">守護海洋行動</span>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-creatures about-creatures-left" aria-hidden="true">
+    <span class="about-creature turtle"></span>
+    <span class="about-creature jelly"></span>
+    <span class="about-creature small-fish"></span>
+    <span class="about-creature dolphin"></span>
+    <span class="about-creature crab"></span>
+  </div>
+  <div class="about-creatures about-creatures-right" aria-hidden="true">
+    <span class="about-creature ray"></span>
+    <span class="about-creature seahorse"></span>
+    <span class="about-creature small-fish"></span>
+    <span class="about-creature whale"></span>
+    <span class="about-creature starfish"></span>
+  </div>
+  <div class="about-left">
+    <img src="about-ocean.png" alt="海洋污染與保育理念圖片">
+  </div>
+  <div class="about-right">
+    <h2>我們的理念</h2>
+    <p>
+      海洋孕育生命，也提供人類重要資源。<br>
+      但塑膠污染、過度捕撈與氣候變遷，正逐漸破壞海洋生態。<br><br>
+      我們希望透過網站，讓更多人認識台灣海洋生物，
+      一起關注永續發展與保育議題。
+    </p>
+  </div>
+</section>
+
+<section class="data" id="danger">
+  <div class="card">
+    <h3>800萬噸+</h3>
+    <p>每年流入海洋塑膠垃圾</p>
+  </div>
+  <div class="card">
+    <h3>90%</h3>
+    <p>全球魚類資源面臨壓力</p>
+  </div>
+  <div class="card">
+    <h3>1566公里</h3>
+    <p>台灣海岸線總長</p>
+  </div>
+</section>
+
+<section class="enter-map" id="map">
+  <h2>探索台灣海洋生物分布</h2>
+  <p>透過互動地圖，認識各地區特色海洋生物</p>
+  <a href="Taiwan.html" class="btn2">立即探索</a>
+</section>
+
+<section class="footer-note" id="sdgs">
+  關注海洋保育，從認識、參與到行動，讓永續真正發生。
+</section>
+
+<script src="script/index.js"></script>
+</body>
+</html>
